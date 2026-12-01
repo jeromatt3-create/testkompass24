@@ -130,7 +130,8 @@
     "keyword": "Ninja Foodi Max Dual Zone vs. Philips Airfryer XXL im Vergleich",
     "intent": "commercial",
     "seasonality": "ganzjährig",
-    "status": "pending"
+    "status": "published",
+    "publishedAt": "2026-12-01T08:26:14.763Z"
   },
   {
     "id": "wasserkocher-temperatureinstellung",
